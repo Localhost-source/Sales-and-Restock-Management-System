@@ -1,0 +1,5 @@
+MoisturizingLotion, Cetaphil, 34, 550.00, USA
+BrighteningToner, TheOrdinary, 56, 650.00, Canada
+ClayFaceMask, Innisfree, 127, 280.00, SouthKorea
+HydratingSerum, LaRoche-Posay, 115, 750.00, France
+SunscreenSPF50+, Neutrogena, 120, 650.00, USA
